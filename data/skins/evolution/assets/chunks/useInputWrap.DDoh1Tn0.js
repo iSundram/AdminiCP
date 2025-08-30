@@ -1,0 +1,1 @@
+import{I as r}from"./input-wrap.Dztzc9ab.js";import{b$ as e,c8 as n,bz as d}from"../index.-_qAmvJJ.js";const f=(t,s)=>{const o=e(),a=s.id||n(t);return(l,u)=>d(r,{...s,id:a},{...o,default:u.slots.default})};export{f as u};

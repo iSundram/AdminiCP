@@ -1,0 +1,1 @@
+import{C as a}from"./index.YCWJMIfA.js";const r=a.post({url:"/CMD_USER_PASSWD",params:{action:"create",referer:"CMD_API_USER_PASSWD"},schema:{username:a.REQUIRED_STRING,passwd:a.REQUIRED_STRING},before:({passwd:s})=>({passwd2:s})});export{r as c};

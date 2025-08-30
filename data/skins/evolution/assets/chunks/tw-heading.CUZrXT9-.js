@@ -1,0 +1,1 @@
+import{d as e,o as a,f as n,w as o,m as s,t as _,bt as r,_ as p}from"../index.-_qAmvJJ.js";const c=e({__name:"tw-heading",props:{text:{},tag:{default:"h2"}},setup(i){return(t,d)=>(a(),n(r(t.tag),{class:"tw-heading dark:text-gray-200"},{default:o(()=>[s(_(t.text),1)]),_:1}))}}),m=p(c,[["__file","tw-heading.vue"]]);export{m as _};

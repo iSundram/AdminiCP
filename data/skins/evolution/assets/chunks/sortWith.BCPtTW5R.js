@@ -1,0 +1,1 @@
+import{bi as s}from"../index.-_qAmvJJ.js";var u=s(function(o,i){return Array.prototype.slice.call(i,0).sort(function(e,a){for(var r=0,t=0;r===0&&t<o.length;)r=o[t](e,a),t+=1;return r})});export{u as s};

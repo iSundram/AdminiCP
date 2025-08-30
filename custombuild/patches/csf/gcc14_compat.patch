@@ -1,0 +1,18 @@
+diff -aur a/csf.c b/csf.c
+--- a/csf.c	2023-07-26 15:40:34.000000000 +0000
++++ b/csf.c	2025-07-23 12:02:20.570157204 +0000
+@@ -3,12 +3,13 @@
+ 	* URL: http://www.configserver.com
+ 	* Email: sales@waytotheweb.com
+ */
++#include <stdlib.h>
+ #include <stdio.h>
+ #include <sys/types.h>
+ #include <unistd.h>
+ #include <string.h>
+ #include <pwd.h>
+-main ()
++int main ()
+ {
+ 	FILE *adminFile;
+ 	FILE *resellerFile;

@@ -1,0 +1,1 @@
+import{bC as e,dL as l,bj as n,dM as s,dN as u}from"../index.-_qAmvJJ.js";var f=e(function(a){return l(n(s,0,u("length",a)),function(){for(var r=0,t=a.length;r<t;){if(!a[r].apply(this,arguments))return!1;r+=1}return!0})});export{f as a};

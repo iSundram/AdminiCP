@@ -1,0 +1,1 @@
+import{_ as o,r as n,o as t,f as r}from"../index.-_qAmvJJ.js";const c={};function _(s,a){const e=n("RouterView");return t(),r(e,{id:"fm-layout"})}const i=o(c,[["render",_],["__file","index.vue"]]);export{i as default};

@@ -1,0 +1,1 @@
+import{d as t,bu as i,c as p,_ as d}from"../index.-_qAmvJJ.js";const s=t({name:"AppValidationProvider",props:{valid:{type:Boolean,default:!0}},setup(a,r){return i("dirtyWithErrors",p(()=>!a.valid)),()=>{var o,e;return((e=(o=r.slots).default)==null?void 0:e.call(o))||null}}}),l=d(s,[["__file","app-validation-provider.vue"]]);export{l as A};
